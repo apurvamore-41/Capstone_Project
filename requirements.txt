@@ -1,0 +1,10 @@
+ollama
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers
+pypdf
+fastmcp
+pandas
+numpy
+rank-bm25
